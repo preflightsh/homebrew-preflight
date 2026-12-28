@@ -5,20 +5,20 @@
 class Preflight < Formula
   desc "Preflight CLI for launch readiness checks"
   homepage "https://github.com/preflightsh/preflight"
-  version "1.2.0"
+  version "1.2.1"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/preflightsh/preflight/releases/download/v1.2.0/preflight_1.2.0_darwin_amd64.tar.gz"
-      sha256 "d7d4622e129e1222b4a0be898ff7c42ad1f0eef2d493d72935e417ae5ce3fb16"
+      url "https://github.com/preflightsh/preflight/releases/download/v1.2.1/preflight_1.2.1_darwin_amd64.tar.gz"
+      sha256 "26829012893d8bc04b754537a824f41893c92bedbc878ca84d90980364c2bc17"
 
       define_method(:install) do
         bin.install "preflight"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/preflightsh/preflight/releases/download/v1.2.0/preflight_1.2.0_darwin_arm64.tar.gz"
-      sha256 "c40b3427b332b07b719b49266f5095dc780217def1f0a78c15f3d78ce8d215c8"
+      url "https://github.com/preflightsh/preflight/releases/download/v1.2.1/preflight_1.2.1_darwin_arm64.tar.gz"
+      sha256 "f54ed6bd4b9a2319385b12a254723b0ef18b1c06a4b35b4b88e65546c484a759"
 
       define_method(:install) do
         bin.install "preflight"
@@ -28,15 +28,15 @@ class Preflight < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/preflightsh/preflight/releases/download/v1.2.0/preflight_1.2.0_linux_amd64.tar.gz"
-      sha256 "b4054867889e1490faad9857c83e3d2e00fe5bf7a7351676119e69b03641373b"
+      url "https://github.com/preflightsh/preflight/releases/download/v1.2.1/preflight_1.2.1_linux_amd64.tar.gz"
+      sha256 "0702aa9d24d41f736ce2289eb468905da9cb51b576597d499e9e412738b265bd"
       define_method(:install) do
         bin.install "preflight"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/preflightsh/preflight/releases/download/v1.2.0/preflight_1.2.0_linux_arm64.tar.gz"
-      sha256 "07e3506cea593bcaf2e97e610911d4c22aa32a01aa75068a2ac3d6ff377429c1"
+      url "https://github.com/preflightsh/preflight/releases/download/v1.2.1/preflight_1.2.1_linux_arm64.tar.gz"
+      sha256 "71b42a87c01382d87113c62c588ed672a743e0691335c219b6c1d248ccea0484"
       define_method(:install) do
         bin.install "preflight"
       end
